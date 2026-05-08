@@ -21,3 +21,4 @@
     - [Component diagram](https://github.com/fpmi-tpmp2026/tpmp-gr10a-lab4-super_oleg/wiki/component%E2%80%90zhylko)
   - [Functional requirements](https://github.com/fpmi-tpmp2026/tpmp-gr10a-lab4-super_oleg/wiki/Functional-requirements)
   - [Specification](https://github.com/fpmi-tpmp2026/tpmp-gr10a-lab4-super_oleg/wiki/Specification)
+  - [Glossary](https://github.com/fpmi-tpmp2026/tpmp-gr10a-lab4-super_oleg/wiki/Glossary)
