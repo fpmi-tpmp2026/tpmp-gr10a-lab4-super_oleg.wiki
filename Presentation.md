@@ -1,0 +1,1 @@
+[Presentation link](https://github.com/fpmi-tpmp2026/tpmp-gr10a-lab4-super_oleg/blob/main/doc/Presentation%201.pdf)
